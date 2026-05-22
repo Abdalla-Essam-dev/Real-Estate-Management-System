@@ -1,0 +1,6 @@
+Property_Id,Owner_Id,Price,Location,Type,Status
+5,0,999999,new egypt,Villa,Available
+1,0,25000,Cairo,Apartment,Available
+2,251230,1200000,Giza,Villa,Rented
+3,251230,450000,Alexandria,Shop,Available
+4,251230,750000,Cairo,Apartment,Sold

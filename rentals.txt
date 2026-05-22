@@ -1,0 +1,2 @@
+Rental_Id,Property_Id,Tenant_Name,Rent_Price,Duration,Day/Month/Year
+1,2,bodi,4000,30,1/5/2026

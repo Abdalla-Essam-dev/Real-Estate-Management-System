@@ -1,0 +1,3 @@
+Sale_Id,Property_Id,Buyer_Id,Sale_Price,Day/Month/Year
+2,3,251230,350000,1/3/29
+1,4,251230,750000,10/5/2026
